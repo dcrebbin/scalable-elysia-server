@@ -1,15 +1,17 @@
-# Elysia with Bun runtime
+# Scalable Server
+
+A scalable server test built with Elysia and Bun.
 
 ## Getting Started
-To get started with this template, simply paste this command into your terminal:
-```bash
-bun create elysia ./elysia-example
-```
 
-## Development
-To start the development server run:
-```bash
-bun run dev
-```
+1. bun install
 
-Open http://localhost:3000/ with your browser to see the result.
+2. copy the `env.example` and create an `env.local` with the required values
+
+3. bun run dev
+
+4. Open http://localhost:3001/ with your browser to see the result.
+
+### OpenAPI 
+
+Avilable @ http://localhost:3001/api/v1/openapi
