@@ -4,10 +4,13 @@ export const openApiDocumentation = {
     version: "1.0.0",
     description: "Scalable Server API",
   },
-  tags: [{ name: "Health", description: "Service health endpoints" }, {
-    name: "Test",
-    description: "Test endpoints",
-  }],
+  tags: [
+    { name: "Health", description: "Service health endpoints" },
+    {
+      name: "Test",
+      description: "Test endpoints",
+    },
+  ],
   components: {
     securitySchemes: {
       workosSession: {
