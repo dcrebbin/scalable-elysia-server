@@ -6,18 +6,16 @@ export const openApiDocumentation = {
   },
   tags: [
     { name: "Health", description: "Service health endpoints" },
-    {
-      name: "Test",
-      description: "Test endpoints",
-    },
+    { name: "Test", description: "Test endpoints" },
+    { name: "Upload", description: "Generic document upload endpoints" },
   ],
   components: {
     securitySchemes: {
-      workosSession: {
-        type: "apiKey" as const,
-        in: "cookie",
-        name: "wos-session",
-        description: "WorkOS session cookie issued by the frontend.",
+      bearerAuth: {
+        type: "http" as const,
+        scheme: "bearer",
+        bearerFormat: "JWT",
+        description: "WorkOS access token issued to the client.",
       },
     },
   },

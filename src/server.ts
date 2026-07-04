@@ -5,6 +5,7 @@ import { requestLogger } from "./plugins/logger.plugin";
 import cors from "@elysiajs/cors";
 import { testRoutes } from "./routes/test";
 import { healthRoutes } from "./routes/health";
+import { uploadRoutes } from "./routes/upload";
 
 const app = new Elysia({ prefix: "/api/v1" })
   .use(requestLogger)
@@ -25,6 +26,7 @@ const app = new Elysia({ prefix: "/api/v1" })
   )
   .get("/", () => "Hello Elysia")
   .use(healthRoutes)
+  .use(uploadRoutes)
   .use(testRoutes)
   .listen(env.PORT ?? 3001);
 
